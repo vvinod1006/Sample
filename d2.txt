@@ -1,2 +1,3 @@
 d2 fileof dev2
-modofied file of dev2
+modified f2 file
+merge confilct file1
